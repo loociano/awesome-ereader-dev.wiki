@@ -1,4 +1,4 @@
-Based on [Nintendo e-Reader Z80 API List](http://users.skynet.be/firefly/gba/e-reader/api_z80.htm), last updated on 2004-05-16.
+The following API expands [Tim Schuerewegen's Nintendo e-Reader Z80 API List](http://users.skynet.be/firefly/gba/e-reader/api_z80.htm), which was last updated in 2004.
 
 | Opcode | Instruction | Function |
 | ----|--------| ---------|
