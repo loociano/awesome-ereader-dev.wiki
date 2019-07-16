@@ -9,12 +9,11 @@ The following API expands [Tim Schuerewegen's Nintendo e-Reader Z80 API List](ht
 ## `ERAPI_FadeIn`
 
 Inputs:
-* `a`: speed, number of frames (0..x)
+* `a`: speed from `0x00` to `0xff`, the smaller the fastest.
 
 ## `ERAPI_FadeOut`
 
-Inputs:
-* `a`: speed, number of frames (0..x)
+Inputs: untested
 
 ## `ERAPI_Exit`
 
