@@ -2,9 +2,9 @@ The following API expands [Tim Schuerewegen's Nintendo e-Reader Z80 API List](ht
 
 | Opcode | Instruction | Function |
 | ----|--------| ---------|
-| `c7 00`| `rst 0x00 0x00`| [`ERAPI_FadeIn`](#erapi_fadein)|
-| `c7 01`| `rst 0x00 0x01`| [`ERAPI_FadeOut`](#erapi_fadeout)|
-| `cf 00`| `rst 0x08 0x00`| [`ERAPI_Exit`](#erapi_exit)|
+| `c7 00`| `rst 0x00 .db 0x00`| [`ERAPI_FadeIn`](#erapi_fadein)|
+| `c7 01`| `rst 0x00 .db 0x01`| [`ERAPI_FadeOut`](#erapi_fadeout)|
+| `cf 00`| `rst 0x08 .db 0x00`| [`ERAPI_Exit`](#erapi_exit)|
 
 ## `ERAPI_FadeIn`
 
