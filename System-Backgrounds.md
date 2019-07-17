@@ -1,4 +1,6 @@
-API ERAPI_LoadBackgroundSystem loads a system background from `0` to `0x65`.
+API `ERAPI_LoadBackgroundSystem` loads one of the 100 available system backgrounds:
+* Load background number in `a`: value from `0` to `0x65`.
+* Load background color in `e`: `0`, `1`, `2` or `3` (black).
 
 ![](https://raw.githubusercontent.com/loociano/awesome-ereader-dev/master/bgs/bg01.png)
 ![](https://raw.githubusercontent.com/loociano/awesome-ereader-dev/master/bgs/bg02.png)
